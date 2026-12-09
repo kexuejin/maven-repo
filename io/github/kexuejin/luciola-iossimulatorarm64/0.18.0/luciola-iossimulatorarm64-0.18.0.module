@@ -1,0 +1,141 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../luciola/0.18.0/luciola-0.18.0.module",
+    "group": "io.github.kexuejin",
+    "module": "luciola",
+    "version": "0.18.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "atomicfu",
+          "version": {
+            "requires": "0.26.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "luciola-iosSimulatorArm64Main-0.18.0.klib",
+          "url": "luciola-iossimulatorarm64-0.18.0.klib",
+          "size": 524092,
+          "sha512": "189a33b25f3104402090ce8d4c78cb8301185a8af8a945a1d49c541c1199bd3474a7a503c5129d73c8af1a52d9ad5ad75c65cdf508edbb499696aabd2fce4ef4",
+          "sha256": "68af810a10f14d9bc47b935d0ab1217bf50795b585a2c343d5dd099cff1b4e5b",
+          "sha1": "c07d1b15a2a9b905847e04fe04b8f1427b748686",
+          "md5": "6f41eddddab7cf33cf092f30eafea667"
+        },
+        {
+          "name": "luciola-iosSimulatorArm64Cinterop-luciola_uniffiMain-0.18.0.klib",
+          "url": "luciola-iossimulatorarm64-0.18.0-cinterop-luciola_uniffi.klib",
+          "size": 18137125,
+          "sha512": "a55f405afc7a6d2cc113247150bdbe1da3f20932af2ad16cd753748b3553978195393d525d89b1c2ac72a976dd52de03536504ca40524c5f0d9e79aba06702d5",
+          "sha256": "d96969b729d3889d5700e96fa42067b4f645ae12d76ae5d0ac10e1e3278463ab",
+          "sha1": "95709c0201b8e3ab86b11a300b8bed1acd3fa752",
+          "md5": "7fb3c6a4fd2899695c225dde6e1d22de"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "luciola-iossimulatorarm64-0.18.0-sources.jar",
+          "url": "luciola-iossimulatorarm64-0.18.0-sources.jar",
+          "size": 84109,
+          "sha512": "717f4987b1adcdc87c0acc0e64d822c4f62ead9491115ac717099c98a00be08943da466936eb6dd8225cbc230d800831a0a5f00e87d14ffd447c659579beb6f7",
+          "sha256": "14e2ad6f8471e5051edc3a86b11be5b44a50ca098660afb03c832427f3b1463e",
+          "sha1": "7b674262ab1d829fb682fa44c70ce24481d7c894",
+          "md5": "07441f8a7a7f832a5389d918402ed249"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "atomicfu",
+          "version": {
+            "requires": "0.26.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "luciola-iossimulatorarm64-0.18.0-metadata.jar",
+          "url": "luciola-iossimulatorarm64-0.18.0-metadata.jar",
+          "size": 61498,
+          "sha512": "92c68d9d99c33b4f1859e48dc8ada834467c2fd9a40a014f3e0e26f43d8f1ed9b1e5ec5ffc9c599cb9cdc6ebc4fa727645b6086aa500f9779eb30325125bfb10",
+          "sha256": "1b91affa7e973418366ddda9e7a1ce4e0964726d650cd5a8163708eea24c7f6e",
+          "sha1": "05c5721e44a0b2165e1ccd9af3ec44de4bdb534c",
+          "md5": "4200f01fae8424ef24c748ea16759bb4"
+        }
+      ]
+    }
+  ]
+}

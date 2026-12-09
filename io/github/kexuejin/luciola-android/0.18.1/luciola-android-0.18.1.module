@@ -1,0 +1,143 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../luciola/0.18.1/luciola-0.18.1.module",
+    "group": "io.github.kexuejin",
+    "module": "luciola",
+    "version": "0.18.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "luciola.aar",
+          "url": "luciola-android-0.18.1.aar",
+          "size": 3284671,
+          "sha512": "68c348edd730a3282b561a0be6dcb4baea2d978423fdfdba6af6fc5e371afaafd386e64c61ec0645785b57354a051dce45fd00e9cc77c0eb6dcd4d48be615486",
+          "sha256": "c3943c00c623ac0940b875ee2093a4da91ffcaa29b5db877c98e3b31fd9f3870",
+          "sha1": "bb2ed725894cca713db0cedb8269c6273cef31b1",
+          "md5": "e73896bbc3dc9380ab54ac658cac07fe"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        },
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.14.0"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ],
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.9.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "atomicfu",
+          "version": {
+            "requires": "0.26.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "luciola.aar",
+          "url": "luciola-android-0.18.1.aar",
+          "size": 3284671,
+          "sha512": "68c348edd730a3282b561a0be6dcb4baea2d978423fdfdba6af6fc5e371afaafd386e64c61ec0645785b57354a051dce45fd00e9cc77c0eb6dcd4d48be615486",
+          "sha256": "c3943c00c623ac0940b875ee2093a4da91ffcaa29b5db877c98e3b31fd9f3870",
+          "sha1": "bb2ed725894cca713db0cedb8269c6273cef31b1",
+          "md5": "e73896bbc3dc9380ab54ac658cac07fe"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "luciola-android-0.18.1-sources.jar",
+          "url": "luciola-android-0.18.1-sources.jar",
+          "size": 88162,
+          "sha512": "fbc4ad75a2dd661ef69894bdda78a2975a28b55f6542004ef8cbcb19b6bc861f3d07b60e7252ca38376159218b60ea78bb64fb3f593fe8bd3d57d2f2c9c5663d",
+          "sha256": "5916722abc40e684ccf592a1a6cbb9556bbd147b6036efa612bd88956df6894a",
+          "sha1": "1d2e2c9ed31f2c9d220217a933cef7f6244fe950",
+          "md5": "91216fa2015ddce58490e864d27f26eb"
+        }
+      ]
+    }
+  ]
+}
