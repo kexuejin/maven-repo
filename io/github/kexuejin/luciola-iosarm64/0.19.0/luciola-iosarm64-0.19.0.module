@@ -1,0 +1,141 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../luciola/0.19.0/luciola-0.19.0.module",
+    "group": "io.github.kexuejin",
+    "module": "luciola",
+    "version": "0.19.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "atomicfu",
+          "version": {
+            "requires": "0.26.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "luciola-iosArm64Main-0.19.0.klib",
+          "url": "luciola-iosarm64-0.19.0.klib",
+          "size": 525123,
+          "sha512": "687a18fe815922ce482cee2e2e82c6305ec279118cf62b49884ab7c0ca1a4a5b21228aed9fc0623d6757ff8ff0d34791293aef632f8025c158178e2ae2571b17",
+          "sha256": "73c49deed03f13477c4fab0ddfcd53904a0740f2a784c2e8574a2a5ebfde2e07",
+          "sha1": "c1a9fc5fdd4f014ada2dc6be8974a4bfc0713f87",
+          "md5": "6ad4f2ba23d438fc100b816893ccab1a"
+        },
+        {
+          "name": "luciola-iosArm64Cinterop-luciola_uniffiMain-0.19.0.klib",
+          "url": "luciola-iosarm64-0.19.0-cinterop-luciola_uniffi.klib",
+          "size": 14314788,
+          "sha512": "ff2223ce8c43f35ba19882f0367bd92266a55973a13a17afb845718ae847797d7104101d4dbf7c9f36a48a2acc93079c3ce088872f2903a2bf3b3afdb8481423",
+          "sha256": "acfdaaacb0f62e36956031aa4d2994ce7c3cd7055e393dc2b893df458ed19a77",
+          "sha1": "97696833b9b3bead57359252d5344c524c3cb8c2",
+          "md5": "7d8c1f69127c22ced5b1a2a5ab75da9d"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "luciola-iosarm64-0.19.0-sources.jar",
+          "url": "luciola-iosarm64-0.19.0-sources.jar",
+          "size": 84235,
+          "sha512": "99b2230cc7149c622edf5af6a589349609c677e0f67ab58e2cae489adf207a55eafd175d8a55386f5c94435d92bded24a217c446d2a8d5ceb1594d984f1538da",
+          "sha256": "2da74370b0f82cf311d57ea70595b532a3f7291ec9752e314fc71674eb9b251c",
+          "sha1": "abf14bce6a8a5afae33c90ad65ab1a780476bf9b",
+          "md5": "72998a05f6febcd57a7b7d9e9a2dd03f"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "atomicfu",
+          "version": {
+            "requires": "0.26.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "luciola-iosarm64-0.19.0-metadata.jar",
+          "url": "luciola-iosarm64-0.19.0-metadata.jar",
+          "size": 61498,
+          "sha512": "92c68d9d99c33b4f1859e48dc8ada834467c2fd9a40a014f3e0e26f43d8f1ed9b1e5ec5ffc9c599cb9cdc6ebc4fa727645b6086aa500f9779eb30325125bfb10",
+          "sha256": "1b91affa7e973418366ddda9e7a1ce4e0964726d650cd5a8163708eea24c7f6e",
+          "sha1": "05c5721e44a0b2165e1ccd9af3ec44de4bdb534c",
+          "md5": "4200f01fae8424ef24c748ea16759bb4"
+        }
+      ]
+    }
+  ]
+}

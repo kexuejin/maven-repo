@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../luciola/0.19.0/luciola-0.19.0.module",
+    "group": "io.github.kexuejin",
+    "module": "luciola",
+    "version": "0.19.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "luciola-jvm-0.19.0.jar",
+          "url": "luciola-jvm-0.19.0.jar",
+          "size": 1033076,
+          "sha512": "2e6a12686bf41a0f1c49c78be5e6d36e51889423a980f6a752b2f9f8712b646f33704644505251c05fa31a0bd4c98967176b4e89056c5254cc9e0b6a30117195",
+          "sha256": "0d306372adb1747d03fc4f0d4c1e65a8a503b877b156c8634ba7ac66daee1fd5",
+          "sha1": "1da4f36951a1450f76a41e732bb55eafb8a23227",
+          "md5": "4b988d96fd034778b0d8f5c3034aae5f"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        },
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.14.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "atomicfu",
+          "version": {
+            "requires": "0.26.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "luciola-jvm-0.19.0.jar",
+          "url": "luciola-jvm-0.19.0.jar",
+          "size": 1033076,
+          "sha512": "2e6a12686bf41a0f1c49c78be5e6d36e51889423a980f6a752b2f9f8712b646f33704644505251c05fa31a0bd4c98967176b4e89056c5254cc9e0b6a30117195",
+          "sha256": "0d306372adb1747d03fc4f0d4c1e65a8a503b877b156c8634ba7ac66daee1fd5",
+          "sha1": "1da4f36951a1450f76a41e732bb55eafb8a23227",
+          "md5": "4b988d96fd034778b0d8f5c3034aae5f"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "luciola-jvm-0.19.0-sources.jar",
+          "url": "luciola-jvm-0.19.0-sources.jar",
+          "size": 85429,
+          "sha512": "42f7b3694cca53ba5fa8b03e70edc3dfa6b31f32c8b16fdfcb22e2471faabf822843dcd5e704cbca9515d9058f2f0babb8b0fd815f9d07f62e0524d0dd70d397",
+          "sha256": "b69da3ea50a4b4fddb6d9077ba08c23a5a7d1faf0acdbdc000ebd730be4b1a02",
+          "sha1": "1466ee16f7ef2715f03c0443940dae3f322edb06",
+          "md5": "f1b07e0c639cac769be499a987f034f4"
+        }
+      ]
+    }
+  ]
+}
